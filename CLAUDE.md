@@ -27,6 +27,15 @@ Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkes
 - Tutar ve süreler yılıyla yazılır ("2026 harcı: ..."), çünkü her yıl değişir.
 - "Sık durumlar" bölümü gerçek hayat sorularını cevaplar: kim yapabilir, başkası yerine yapabilir mi, engel varsa ne olur.
 
+## Kullanıcı bilgi verince
+
+Kullanıcı yaşadığı bir durumu ya da öğrendiği bir bilgiyi anlatırsa ("arkadaşım aracımı muayeneye götürebildi", "e-haciz yüzünden devir olmadı"):
+
+1. Resmi kaynaktan doğrula.
+2. İlgili modülün "Sık durumlar" bölümüne ekle; modül yoksa şablonla aç, kurum README'sine ve gerekiyorsa rehbere bağla.
+3. Resmi kaynak bulunamazsa yine yaz ama kaynağa "kullanıcı deneyimi, YYYY-MM-DD" yaz ve `durum: kısmen doğrulandı` yap.
+4. Commit et ve push et.
+
 ## Kurallar
 
 - Uydurma URL yok. Sadece açılıp görülen resmi linkler.
