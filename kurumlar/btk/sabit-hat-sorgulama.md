@@ -22,6 +22,11 @@ Adına tescilli sabit telefon abonelikleri.
 1. [turkiye.gov.tr/btk-sabit-hat-sorgulama](https://www.turkiye.gov.tr/btk-sabit-hat-sorgulama) aç, giriş yap.
 2. Listeyi kontrol et; bilmediğin abonelik varsa operatöre başvur.
 
+## Sık durumlar
+
+**"Taşındım ama eski evdeki internet/telefon aboneliği hâlâ adıma görünüyor."**
+Operatöre başvurup aboneliği kapat. Kapatmazsan faturalar adına gelmeye devam eder ve ödenmezse icraya düşebilir.
+
 ## Dikkat
 
 - Şirket adına hatlar için "Sabit Hat Sorgulama (Tüzel Kişi)", vefat eden yakın için "Sabit Hat Sorgulama (Mirasçısı Olduğunuz Kişi Adına)" hizmetleri ayrı.

@@ -24,6 +24,14 @@ PTT'nin işlettiği Ulusal Elektronik Tebligat Sistemi (UETS). Resmi tebligatlar
 2. Adres yoksa UETS'den bireysel hesap aç (online kayıt: https://basvuru.etebligat.gov.tr/online-bireysel.php).
 3. Gelen tebligatları e-Devlet'ten veya https://ptt.etebligat.gov.tr/login adresinden gör.
 
+## Sık durumlar
+
+**"e-Tebligat adresim var mı, nasıl anlarım?"**
+e-Devlet'te "e-Tebligatlarım" ekranını aç. Bilerek bir UETS hesabı açmadıysan büyük ihtimalle yoktur ve tebligatlar kâğıt gelir.
+
+**"e-Tebligat adresi almalı mıyım?"**
+Avantajı: tebligat anında gelir, kaybolmaz. Dezavantajı: hesabı açmasan bile 5. günün sonunda tebliğ edilmiş sayılır; bakmazsan süreleri kaçırırsın. Düzenli bakmayacaksan açmak zorunda değilsin.
+
 ## Dikkat
 
 - Gerçek kişiler için e-tebligat adresi **isteğe bağlı**. Adresin yoksa sana e-tebligat gelmez; tebligatlar kâğıt olarak gelir. "Yıllardır bekleyen tebligat" ancak adres aldıysan olabilir.

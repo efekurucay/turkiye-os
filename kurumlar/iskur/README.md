@@ -9,13 +9,14 @@ son_kontrol: 2026-09-29
 
 # Türkiye İş Kurumu (İŞKUR)
 
-İş arayan ile işvereni buluşturur, işsizlik sigortası ödemelerini (işsizlik ödeneği, kısa çalışma, yarım çalışma ödeneği) yürütür.
+İş arayan ile işvereni buluşturur, meslek kursları ve Toplum Yararına Programlar (TYP) açar, işsizlik sigortası ödemelerini (işsizlik ödeneği, kısa çalışma, yarım çalışma ödeneği) yürütür.
 
 ## Hizmetler
 
 | Hizmet | Ne işe yarar |
 |--------|--------------|
 | [İşsizlik Ödeneği / İş Kaybı Tazminatı Başvurusu](issizlik-odenegi-basvurusu.md) | İşten çıkınca ödenek başvurusu ve ödeme takibi |
+| [İş arama, kurslar ve TYP](is-arama-ve-kurslar.md) | İş arayan kaydı, ilanlar, meslek kursları, TYP, danışman randevusu |
 
 ## Kaynaklar
 

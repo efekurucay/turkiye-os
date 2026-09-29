@@ -23,6 +23,14 @@ Sulh hukuk mahkemelerinin verdiği ve seni mirasçı olarak gösteren mirasçıl
 1. turkiye.gov.tr'de "Veraset İlamı Sorgulama" ara, Adalet Bakanlığı olanı seç.
 2. Kimliğini doğrula, listeyi gör.
 
+## Sık durumlar
+
+**"Babam vefat etti, veraset ilamı nereden alırım?"**
+En hızlısı notere gitmek: mirasçılık belgesi noterden alınır. Noterin veremediği durumlarda (ör. mirasçılar arasında uyuşmazlık) sulh hukuk mahkemesine başvurulur. Bkz. [Mirasçılık Belgesi](../turkiye-noterler-birligi/mirascilik-belgesi.md).
+
+**"Vefat edenin borçları bana geçer mi?"**
+Miras borçlarıyla birlikte geçer. Borç fazlaysa mirası reddetme (reddi miras) yolu var, süresi sınırlı. Bu konuda hemen bir avukata ya da baro [adli yardım](adli-yardim.md)ına danış.
+
 ## Dikkat
 
 - Sadece **mahkemeden** alınmış belgeler görünür. Noterden alınanlar için [Türkiye Noterler Birliği sorgulaması](../turkiye-noterler-birligi/mirascilik-belgesi.md)na bak.

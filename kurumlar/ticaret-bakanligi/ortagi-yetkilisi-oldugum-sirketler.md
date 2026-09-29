@@ -23,6 +23,11 @@ Ticaret siciline kayıtlı, sahibi / ortağı / yetkilisi olduğun işletme ve �
 2. Listeyi kontrol et.
 3. Tanımadığın kayıt varsa: ilgili ticaret sicil müdürlüğüne başvur, savcılığa suç duyurusunda bulun, [kısıt koy](ortak-yetkili-kisitlama.md).
 
+## Sık durumlar
+
+**"Hiç tanımadığım bir şirkette ortak görünüyorum."**
+Kimliğin kötüye kullanılmış olabilir. Şirketin bağlı olduğu ticaret sicil müdürlüğüne başvur, savcılığa suç duyurusunda bulun, sonra [kısıt koy](ortak-yetkili-kisitlama.md). Şirketin vergi ve SGK borçları ortak ve yöneticilere de dönebileceği için beklemeden hareket et.
+
 ## Dikkat
 
 - e-Devlet'te benzer açıklamalı ikinci bir hizmet var: "Ticari İşletme ve Şirket Sorgulama" (https://www.turkiye.gov.tr/gtb-ticari-isletme-ve-sirket-sorgulama). İkisi arasındaki fark sayfalarda net değil; biri boş dönerse diğerine de bak.

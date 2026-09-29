@@ -25,6 +25,17 @@ Borçlu, alacaklı ya da vekil olarak taraf olduğun, UYAP'a kayıtlı icra taki
 
 Alternatif: https://vatandas.uyap.gov.tr → "Tarafı Olduğunuz İcra Dosyaları".
 
+## Sık durumlar
+
+**"Adıma icra dosyası çıktı, ne yapmalıyım?"**
+Önce dosyadaki ödeme emrinin tebliğ tarihine bak. 7 gün geçmediyse itiraz edebilirsin: [İcra ödeme emrine itiraz](icra-odeme-emrine-itiraz.md). Geçtiyse takip kesinleşmiştir; borcu ödemek ya da alacaklıyla anlaşmak gerekir.
+
+**"İcra borcunu nasıl öderim?"**
+Ödeme emrinde yazan icra dairesi hesabına ya da UYAP Vatandaş Portalı'ndan dosyaya ödeme yapılır. Ödedikten sonra dosyanın kapanması ve hacizlerin kaldırılması için icra dairesine başvur.
+
+**"Maaşıma haciz geldi, ne kadar kesilir?"**
+Bkz. [Maaş haczi ve haczedilemeyen mallar](maas-haczi-ve-haczedilemeyen-mallar.md).
+
 ## Dikkat
 
 - Sadece taraf ya da vekil olduğun dosyalar görünür.

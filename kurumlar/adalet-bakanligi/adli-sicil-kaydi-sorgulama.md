@@ -24,6 +24,14 @@ Adli sicil (halk arasında "sabıka") kaydını görür, barkodlu belge olarak a
 2. Kimliğini doğrula.
 3. Belgeyi oluştur ve indir.
 
+## Sık durumlar
+
+**"İş yeri sabıka kaydı istiyor, nereden alırım?"**
+Buradan barkodlu PDF indir, işverene ver. İşveren barkodu e-Devlet'ten doğrulayabilir; ıslak imza ya da adliyeye gitmen gerekmez.
+
+**"Eski bir mahkûmiyetim var, kayıtta görünür mü?"**
+Belgede ne görüneceği cezanın türüne ve üzerinden geçen süreye göre değişir. Silinme ya da düzeltme talebi için e-Devlet'te "Adli Sicil Silme ve Düzeltme Talebi" var.
+
 ## Dikkat
 
 - Belgeyi alan kurum "Adli Sicil Kaydı Doğrulama" hizmetiyle barkodu kontrol eder.

@@ -24,11 +24,19 @@ Yaptığın kimlik kartı başvurusunun hangi aşamada olduğunu gösterir.
 
 Alternatifler: NVİ sitesi, ALO 199, başvuru sırasında verdiğin telefona/e-postaya gelen SMS/e-posta bildirimleri.
 
+## Sık durumlar
+
+**Başvurdum, kartım ne zaman gelir?**
+Bu hizmette aşamayı görürsün. Kart PTT ile başvuruda verdiğin adrese gelir. Basım süresi için resmi bir gün sayısı yayımlanmıyor.
+
 ## Dikkat
 
 - Kart, başvuruda seçtiğin şekilde teslim edilir: PTT ile adrese ya da nüfus müdürlüğünden elden. Yurt dışı başvurularda dış temsilcilik.
-- Kart ücreti ve basım süresi bu kaynaklarda yok; doğrulanmadı.
-- İlgili e-Devlet hizmetleri: "T.C. Kimlik Kartı Başvuru Randevusu", "T.C. Kimlik Kartı Kayıp Bildirimi".
+- Ücret, randevu ve kayıp bildirimi için bkz. [kimlik kartı başvurusu](kimlik-karti-basvurusu.md).
+
+## İlgili
+
+- [Kimlik kartı başvurusu](kimlik-karti-basvurusu.md)
 
 ## Kaynaklar
 

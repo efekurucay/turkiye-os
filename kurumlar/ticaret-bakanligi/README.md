@@ -17,6 +17,7 @@ son_kontrol: 2026-09-29
 |--------|--------------|
 | [Sahibi / Ortağı / Yetkilisi Olduğum Şirketler](ortagi-yetkilisi-oldugum-sirketler.md) | Adına kayıtlı şirket, ortaklık, yöneticilik |
 | [Ortak / Yetkili Olunmasına Yönelik Kısıtlama (MERSİS)](ortak-yetkili-kisitlama.md) | İzinsiz şirket ortağı/yetkilisi yapılmanı engeller |
+| [Tüketici Hakem Heyeti Başvurusu](tuketici-hakem-heyeti-basvurusu.md) | Satıcıyla anlaşmazlıkta ücretsiz başvuru (2026: 186.000 TL altı) |
 
 ## Kaynaklar
 

@@ -11,24 +11,27 @@ durum: kısmen doğrulandı
 
 # Tapu Bilgileri Sorgulama (Mirasçısı Olduğunuz Kişi Adına)
 
-Mirasçısı olduğun, vefat etmiş kişinin (muris) adına TAKBİS'te kayıtlı taşınmazları listeler. "Bilmediğim tapu/miras payı var mı?" sorusunun tapu tarafı budur.
+Vefat eden yakınının (muris) adına kayıtlı taşınmazları görürsün. "Babamın bilmediğimiz bir tarlası var mı?" sorusunun cevabı burada.
 
-## Ne gösterir / ne yapar
+## Ne gösterir
 
 - Murisin adına kayıtlı taşınmazlar
-- Üzerlerindeki ipotek, haciz, intifa hakkı gibi kayıtlar
+- Üzerlerindeki ipotek, haciz, intifa hakkı (kullanma hakkı) gibi kayıtlar
 
 ## Nasıl yapılır
 
-1. Önce mahkemeden veya noterden mirasçılık belgesi (veraset ilamı) alınmış olmalı.
-2. turkiye.gov.tr'de "Tapu Bilgileri Sorgulama (Mirasçısı Olduğunuz Kişi Adına)" ara.
-3. Kimliğini doğrula, murisin T.C. kimlik numarasını gir.
+1. Önce mahkemeden ya da noterden mirasçılık belgesi (veraset ilamı) alınmış olmalı.
+2. turkiye.gov.tr'de "Tapu Bilgileri Sorgulama (Mirasçısı Olduğunuz Kişi Adına)"yı aç.
+3. Murisin T.C. kimlik numarasını gir.
+
+## Sık durumlar
+
+**"Taşınmazları gördüm, miras payım tapuya kendiliğinden geçti mi?"**
+Hayır. Sorgu sadece taşınmazların murise ait olduğunu gösterir. Mirasçılar adına tescil (intikal) ayrı bir tapu işlemi; mirasçılık belgesiyle tapu müdürlüğüne başvurulur.
 
 ## Dikkat
 
-- Murisin T.C. kimlik numarası bilinmiyorsa sorgu yapılamaz.
-- Mirasçılık belgesi şartı ve gösterilen alanlar haber/ikincil kaynaklardan; e-Devlet sayfası girişsiz ayrıntı göstermiyor.
-- Bu sorgu taşınmazların murise ait olduğunu gösterir; miras payının tapuya işlenmesi (intikal) ayrı bir tapu işlemidir.
+- Mirasçılık belgesi şartı ve gösterilen alanlar ikincil kaynaklardan; e-Devlet sayfası girişsiz ayrıntı göstermiyor.
 
 ## İlgili
 

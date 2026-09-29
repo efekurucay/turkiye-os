@@ -23,6 +23,11 @@ Kimlik numarası üzerine kısıt ekleme / kaldırma. Anlık çalışır.
 2. Kısıt ekle.
 3. Kendin şirket kuracak / ortak olacaksan önce kısıtı kaldır.
 
+## Sık durumlar
+
+**"Kısıt koyarsam kendi şirketimi kurabilir miyim?"**
+Kuramazsın. Önce aynı hizmetten kısıtı kaldır, işlemi yap, sonra istersen yeniden koy.
+
 ## Dikkat
 
 - Ticaret Bakanlığı ayrıca kimliği çalınan/sahte kimlik kullanılan kişiler için "Çalıntı/Sahte Kimlik" kısıtından bahsediyor.

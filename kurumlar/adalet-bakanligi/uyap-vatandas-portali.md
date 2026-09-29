@@ -29,6 +29,17 @@ Taraf olduğun dava ve icra dosyalarını, duruşmaları ve dosya evrakını onl
 2. e-Devlet şifresi, e-İmza veya mobil imza ile giriş yap.
 3. Dosya listesinden ilgili dosyayı seçip ayrıntı ve işlem geçmişine bak.
 
+## Sık durumlar
+
+**"e-Devlet şifremle girdim, dilekçe gönderemiyorum."**
+Normal. e-Devlet şifresiyle sadece görüntülersin. Dilekçe, dava açma ve itiraz için e-İmza ya da mobil imza gerekir. Mobil imzayı GSM operatöründen alabilirsin.
+
+**"Avukatsız dava açabilir miyim?"**
+Evet, avukat zorunlu değil. e-İmza ya da mobil imzayla buradan online açarsın, yoksa adliyedeki ön büroya dilekçe verirsin. Masrafı ödeyemiyorsan [Adli yardım](adli-yardim.md).
+
+**"Dosyam başka şehirde, oraya gitmem gerekir mi?"**
+Takip ve evrak gönderme için gerekmez; hepsi UYAP'tan yapılır. Duruşmalar için mahkemeye göre SEGBİS (sesli-görüntülü bilişim sistemi) ile bağlanma imkânı olabilir, mahkemeye sor.
+
 ## Dikkat
 
 - Sadece taraf ya da vekil olduğun dosyalar görünür.

@@ -24,6 +24,14 @@ HGS/OGS bakiyesi yetmediği ya da etiket olmadan geçtiğin otoyol, köprü ve t
 2. Girişsiz: https://webihlaltakip.kgm.gov.tr/WebIhlalSorgulama/Sayfalar/Sorgulama.aspx?lang=tr adresinde plakayı ve doğrulama kodunu gir.
 3. Ödemeyi kgm.gov.tr, turkiye.gov.tr ya da ilgili işletmecinin sitesinden yap.
 
+## Sık durumlar
+
+**"Araç benim adıma ama başkası kullanıyor, ceza bana mı gelir?"**
+Evet. İhlalli geçiş borcu ve cezası aracın ruhsat sahibine (tescil kaydındaki kişiye) çıkar. Aracı kullanan arkadaşınla aranızda çözmeniz gerekir; devlet açısından muhatap sensin.
+
+**"HGS'de bakiye vardı ama ihlal yazılmış."**
+Etiket okunmamış ya da bakiye geç yüklenmiş olabilir. 15 gün içinde kgm.gov.tr'den ya da HGS'yi aldığın yerden kontrol edip öde, cezaya kalmasın. Sonra etiketi aldığın yere (PTT, banka) itiraz et.
+
 ## Dikkat
 
 - **Süre:** Geçişten sonraki 15 gün içinde ödersen ceza yok, sadece geçiş ücreti. 15. gün tatile denk gelirse ilk iş gününe uzar.

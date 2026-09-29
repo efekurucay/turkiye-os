@@ -22,6 +22,17 @@ Mevcut kayıtlarına göre emeklilik için gereken yaş, prim günü, sigortalı
 1. [turkiye.gov.tr/sgk-ne-zaman-emekli-olabilirim](https://www.turkiye.gov.tr/sgk-ne-zaman-emekli-olabilirim) aç, giriş yap.
 2. Sonucu incele.
 
+## Sık durumlar
+
+**"Günüm eksik çıkıyor, borçlanmayla erken emekli olur muyum?"**
+Askerlik, doğum ya da yurt dışı süreleri borçlanarak prim günü ekleyebilirsin. Askerliğin ilk sigorta girişinden önceyse başlangıç tarihin de geriye gidebilir. Ayrıntı ve 2026 tutarları: [askerlik ve doğum borçlanması](askerlik-ve-dogum-borclanmasi.md), [yurt dışı borçlanma](yurt-disi-borclanma.md).
+
+**"Günüm tamam ama yaşım tutmuyor, işten ayrılırsam tazminat alır mıyım?"**
+Yaş dışındaki şartları doldurduysan SGK'dan "kıdem tazminatı alabilir" yazısı alıp ayrılabilirsin ([kıdem ve ihbar](../csgb/kidem-ve-ihbar-tazminati.md)).
+
+**"Hesap tuttu, başvuruyu nereden yaparım?"**
+[Emeklilik başvurusu](emeklilik-basvurusu.md).
+
 ## Dikkat
 
 - "Normal şartlar" demek: borçlanma, engellilik, yıpranma gibi özel durumlar hesaba katılmayabilir. Kesin bilgi için SGK'ya danış.
@@ -31,6 +42,8 @@ Mevcut kayıtlarına göre emeklilik için gereken yaş, prim günü, sigortalı
 ## İlgili
 
 - [SGK Tescil ve Hizmet Dökümü](tescil-ve-hizmet-dokumu.md)
+- [Emeklilik başvurusu](emeklilik-basvurusu.md)
+- [Askerlik ve doğum borçlanması](askerlik-ve-dogum-borclanmasi.md)
 
 ## Kaynaklar
 

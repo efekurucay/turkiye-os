@@ -23,6 +23,14 @@ Adına kayıtlı GSM hatları ve numaraları (tüm operatörler tek listede).
 2. Listedeki numaraları kontrol et.
 3. Tanımadığın hat varsa ilgili operatöre başvurup iptal ettir; kimliğin kötüye kullanıldıysa savcılığa suç duyurusunda bulun.
 
+## Sık durumlar
+
+**"Adıma bilmediğim bir hat var."**
+Hattın operatörüne (Turkcell, Vodafone, Türk Telekom) başvurup iptal ettir. Kimliğin kopyalanmış olabilir: savcılığa suç duyurusunda bulun ve [MERSİS kısıtı](../ticaret-bakanligi/ortak-yetkili-kisitlama.md) gibi koruma adımlarını da at.
+
+**"Başkasının adına kayıtlı hattı kullanıyorum, sorun olur mu?"**
+Hat kimin adına kayıtlıysa hukuki sorumluluk ondadır. Hattı kendi adına devralmak için operatöre birlikte başvurun.
+
 ## Dikkat
 
 - Sadece mobil hatları gösterir. Sabit hat için [Sabit Hat Sorgulama](sabit-hat-sorgulama.md).

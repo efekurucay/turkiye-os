@@ -19,6 +19,11 @@ durum: <doğrulandı | kısmen doğrulandı>
 
 1. ...
 
+## Sık durumlar
+
+**<Gerçek hayattan soru: "Araç başkasının adına, ben muayeneye götürebilir miyim?">**
+<Net cevap: evet/hayır + neden + ne gerekir.>
+
 ## Dikkat
 
 <Sık hata, sınırlama, ilgili yasal süre, ücret detayı. Yoksa bölümü sil.>

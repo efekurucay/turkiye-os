@@ -22,6 +22,14 @@ GİB'deki borç bilgilerin (MTV, gelir vergisi, emlak dışı vergi cezaları vb
 1. [turkiye.gov.tr/gib-vergi-borcu-sorgu](https://www.turkiye.gov.tr/gib-vergi-borcu-sorgu) aç, giriş yap.
 2. Borçları incele, istersen kartla öde.
 
+## Sık durumlar
+
+**"Adıma vergi borcu çıktı ama bilmiyorum, nereden gelmiş?"**
+Listede borcun türü (MTV, gelir vergisi, ceza) ve vergi dairesi yazar. Tanımadığın bir borçsa o vergi dairesini ara ya da VİMER'e (189) sor. Trafik cezaları da vergi dairesinden tahsil edildiği için burada görünür.
+
+**"Borcu ödeyemiyorum."**
+Taksitlendirme iste: [Tecil ve taksitlendirme](vergi-borcu-tecil-taksitlendirme.md). Ödemezsen önce ödeme emri, sonra haciz gelir: [Ödeme emri](odeme-emri-ve-itiraz.md), [e-Haciz](e-haciz-sorgulama.md).
+
 ## Dikkat
 
 - Emlak vergisi belediyeye ödenir; bu listede çıkmayabilir.

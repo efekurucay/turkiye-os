@@ -40,6 +40,23 @@ Günlük ödenek: son 4 ayın prime esas brüt kazancının günlük ortalaması
 2. [turkiye.gov.tr/issizlik-odenegi-basvurusu](https://www.turkiye.gov.tr/issizlik-odenegi-basvurusu) aç, giriş yap, başvur.
 3. Ödemeleri [ödeme sorgulama](https://www.turkiye.gov.tr/issizlik-odenegi-odemesi) hizmetinden takip et.
 
+## Sık durumlar
+
+**"İstifa ettim, işsizlik maaşı alabilir miyim?"**
+Genelde hayır; ödenek kendi isteğin ve kusurun dışında işsiz kalanlara verilir. İstisna: maaşın ödenmemesi, sağlık sebebi, işverenin kötü davranışı gibi **haklı sebeple** fesih (4857 md. 24) yaptıysan hak kazanırsın (4447 md. 51). Bunu işverenin SGK'ya doğru kodla (ör. 24, 25) bildirmesi gerekir.
+
+**"İşveren beni çıkarırken yanlış kod verdi, işsizlik alamıyorum."**
+Önce işverenden SGK'da düzeltmesini iste, düzeltilince İŞKUR'a itiraz et. Olmazsa arabuluculuk tutanağı ya da mahkeme kararıyla İŞKUR'a başvurursun. Adım adım: [çıkış kodu](../sgk/ise-giris-cikis-bildirgesi.md#sık-durumlar).
+
+**"Ödenek alırken hastaneye gidebilir miyim?"**
+Evet, ödenek aldığın sürece sağlık hakkın devam eder ([SPAS](../sgk/spas-mustehaklik-sorgulama.md)).
+
+**"Ödenek alırken yeni iş buldum."**
+Yeni işe girince ödenek kesilir ama kalan hakkın kaybolmaz. Yeni işten, ödenek şartlarını yeniden sağlamadan işsiz kalırsan eski hakkının kalan süresini alırsın. Şartları yeniden sağlayarak işsiz kalırsan sadece yeni hakkın kadar ödenek alırsın (4447 md. 50).
+
+**"Borcum var, işsizlik ödeneğime haciz gelir mi?"**
+Hayır. İşsizlik ödeneği nafaka borcu dışında haczedilemez, damga vergisi dışında kesinti yapılmaz (4447 md. 50).
+
 ## Dikkat
 
 - 30 gün geçerse, zorlayıcı sebep yoksa geciken gün sayısı toplam ödenek süresinden düşülür.
@@ -48,9 +65,12 @@ Günlük ödenek: son 4 ayın prime esas brüt kazancının günlük ortalaması
 ## İlgili
 
 - [SGK Tescil ve Hizmet Dökümü](../sgk/tescil-ve-hizmet-dokumu.md)
+- [4A İşe Giriş Çıkış Bildirgesi](../sgk/ise-giris-cikis-bildirgesi.md) — çıkış kodunu buradan kontrol et
+- [İş arama ve kurslar](is-arama-ve-kurslar.md)
 
 ## Kaynaklar
 
 - [İşsizlik Ödeneği/İş Kaybı Tazminatı Başvurusu — e-Devlet](https://www.turkiye.gov.tr/issizlik-odenegi-basvurusu) — erişim 2026-09-29
 - [İşsizlik Ödeneği — İŞKUR](https://www.iskur.gov.tr/is-arayan/issizlik-sigortasi/issizlik-odenegi/) — erişim 2026-09-29
+- [4447 sayılı İşsizlik Sigortası Kanunu md. 50, 51, 52 — mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4447.pdf) — erişim 2026-09-29
 - [Ödeme sorgulama — e-Devlet](https://www.turkiye.gov.tr/issizlik-odenegi-odemesi) — erişim 2026-09-29

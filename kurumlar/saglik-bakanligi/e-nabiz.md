@@ -30,14 +30,34 @@ Sağlık kuruluşlarından toplanan tüm sağlık verini tek yerde gösterir: mu
 2. e-Devlet ile giriş yap. e-Devlet şifren yoksa aile hekimine telefonunu kaydettirip SMS koduyla girebilirsin.
 3. Soldaki menüden Tahlillerim / Reçetelerim vb. bölümlere gir.
 
+## Sık durumlar
+
+**Tahlil sonucum çıktı mı?**
+e-Nabız'da "Tahlillerim"e bak. Sonuç laboratuvar onaylayınca düşer, hastaneye gitmen gerekmez.
+
+**Başka hastanedeki doktor eski tahlillerimi görebilir mi?**
+Paylaşım ayarına bağlı. Ayarlardan tedavi eden hekimle ya da geçici olarak paylaşım açabilirsin.
+
+**İlaç raporum / istirahat raporum nerede?**
+e-Nabız'da "Raporlarım" bölümünde. e-Devlet'te ayrıca "İlaç Raporları Sorgulama" ve "İstirahat Raporları Sorgulama" hizmetleri var.
+
+**e-Devlet şifrem yok, nasıl girerim?**
+Aile hekimine telefon numaranı kaydettir, SMS ile gelen tek kullanımlık kodla gir.
+
 ## Dikkat
 
 - Paylaşım ayarları senin kontrolünde: hiçbir hekim, sadece aile hekimi, tedavi eden hekim, hastane geneli ya da bakanlık geneli. Geçici paylaşım (1 saat - 2 ay) da açılabilir. Ayarları kontrol et.
 - Erişim kayıtlarından verine bakan hekimleri görebilirsin.
 - Reçeteler için ayrı bir sistem de var: Reçetem (https://recetem.enabiz.gov.tr/).
 
+## İlgili
+
+- [MHRS hastane randevusu](mhrs-hastane-randevusu.md)
+- [Aile hekimi değiştirme](aile-hekimi-degistirme.md)
+
 ## Kaynaklar
 
 - [e-Nabız Yardım](https://enabiz.gov.tr/yardim/index) — erişim 2026-09-29
 - [e-Devlet e-Nabız hizmet sayfası](https://www.turkiye.gov.tr/saglik-bakanligi-e-nabiz-kisisel-saglik-sistemi) — erişim 2026-09-29
+- [e-Devlet: Sağlık Bakanlığı hizmet listesi](https://www.turkiye.gov.tr/saglik-bakanligi) — erişim 2026-09-29
 - [e-Nabız kullanım kılavuzu (PDF)](https://enabiz.gov.tr/document/User_Manual.pdf) — arama sonucunda görüldü

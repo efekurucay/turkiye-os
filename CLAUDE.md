@@ -19,6 +19,14 @@ Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkes
 3. Cevapta hizmetin resmi adını, kanalı (e-Devlet / kurum sitesi / şahsen), linki ve kaynağı ver.
 4. Doğrulanan yeni bilgiyi şablona uygun şekilde ilgili modüle yaz; kurum README'sindeki hizmet tablosunu, yeni kurumsa kök `README.md` kurum tablosunu güncelle.
 
+## Dil
+
+- Sade Türkçe, kısa cümle, "sen" diye hitap. Resmi yazı dili değil, bilen bir arkadaşın anlatması gibi.
+- Terim ilk geçtiğinde parantezde açıklanır: "muris (vefat eden kişi)".
+- Önce cevap, sonra detay. Adımlar numaralı, şartlar madde madde.
+- Tutar ve süreler yılıyla yazılır ("2026 harcı: ..."), çünkü her yıl değişir.
+- "Sık durumlar" bölümü gerçek hayat sorularını cevaplar: kim yapabilir, başkası yerine yapabilir mi, engel varsa ne olur.
+
 ## Kurallar
 
 - Uydurma URL yok. Sadece açılıp görülen resmi linkler.

@@ -25,6 +25,17 @@ Seçmen kaydını ve seçimde hangi sandıkta oy kullanacağını gösterir.
 2. Girişsiz: YSK'nın https://secmen.ysk.gov.tr/ysk/ sayfası.
 3. Mobil: YSK "Seçmen Sorgulama" uygulaması.
 
+## Sık durumlar
+
+**Taşındım, oyumu nerede kullanacağım?**
+Seçmen kaydın nüfustaki yerleşim yeri adresine göre oluşur. Taşındıysan önce adresini nüfusa bildir; seçmen kaydın yeni adrese göre güncellenir. Seçim takviminde kütük (kayıt listesi) belirli bir tarihte dondurulur; o tarihten sonra yaptığın adres değişikliği o seçime yansımaz. Kesin tarih her seçimde YSK tarafından ilan edilir.
+
+**Evimde tanımadığım biri seçmen olarak kayıtlı görünüyor.**
+Askı döneminde (listelerin ilan edildiği süre) ilçe seçim kuruluna itiraz edebilirsin. Adresine izinsiz kayıt yapılmasının nüfus tarafı için NVİ'nin adres işlemlerine bak.
+
+**Seçimden önce sandığımı öğrenmek istiyorum.**
+Seçim yaklaşınca bu hizmet ya da YSK mobil uygulaması okul ve sandık numarasını gösterir.
+
 ## Dikkat
 
 - YSK sitesinde istenen kimlik bilgileri (seri no mu, nüfus sıra no mu) haber kaynaklarında farklı yazılıyor; sayfa açılıp doğrulanmadı.

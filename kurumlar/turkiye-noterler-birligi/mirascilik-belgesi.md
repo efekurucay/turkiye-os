@@ -28,6 +28,14 @@ Noterden almak:
 
 e-Devlet'ten sorgulamak: turkiye.gov.tr'de "Veraset İlamı Sorgulama" ara, Türkiye Noterler Birliği olanı seç.
 
+## Sık durumlar
+
+**"Vefat eden babamın adına araç var mı, nasıl satarız?"**
+e-Devlet'teki "Adıma Tescilli Araç Sorgulama (Mirasçısı Olduğunuz Kişi Adına)" hizmeti murisin (vefat eden kişinin) araçlarını gösterir. Satış için önce mirasçılık belgesi alınır, sonra satış noterde tüm mirasçıların ya da vekillerinin katılımıyla yapılır. Bkz. [Noterde Araç Satışı](noterde-arac-satisi.md).
+
+**"Mirasçılardan biri başka şehirde."**
+Bulunduğu yerdeki notere gidip vekaletname verir. Bkz. [Vekaletname](vekaletname.md).
+
 ## Dikkat
 
 Noter şu durumlarda belge vermez, "ret belgesi" düzenleyip **sulh hukuk mahkemesine** yönlendirir:
@@ -45,6 +53,8 @@ Mahkeme yolu: murisin son yerleşim yerindeki sulh hukuk mahkemesine dilekçeyle
 
 ## İlgili
 
+- [Vekaletname](vekaletname.md)
+- [Noterde Araç Satışı](noterde-arac-satisi.md)
 - [Veraset İlamı Sorgulama (Adalet)](../adalet-bakanligi/veraset-ilami-sorgulama.md)
 - [Tapu Bilgileri Sorgulama (Mirasçısı Olduğunuz Kişi Adına)](../tkgm/tapu-bilgileri-sorgulama-mirasci.md)
 
