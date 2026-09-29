@@ -4,14 +4,22 @@ Türkiye devlet kurumları ve e-Devlet işlemleri için bilgi bankası. Kullanı
 
 Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkese geçerli bilgi var.
 
+## Yapı
+
+- `kurumlar/<kurum>/README.md`: kurumun kendisi (ne yapar, site, bağlı olduğu yer, hizmet listesi)
+- `kurumlar/<kurum>/<hizmet>.md`: tek bir hizmet (modül). Bir hizmet, onu veren kurumun klasöründe durur.
+- `rehberler/<konu>.md`: birden çok kurumu kesen senaryolar ("kendini kontrol et", "miras süreci"). İçerik tekrar etmez, hizmet dosyalarına link verir.
+- `_templates/`: `kurum.md` ve `hizmet.md` şablonları. Yeni dosya bunlara uyar.
+- Dosya/klasör adları ASCII kebab-case (`adalet-bakanligi`, `trafik-ceza-sorgulama`).
+
 ## Soru cevaplarken
 
-1. Önce `konular/` altındaki dosyalara bak.
-2. Bilgi yoksa ya da `doğrulanmadı` işaretliyse web'den kontrol et (turkiye.gov.tr, kurumun resmi sitesi).
-3. Cevapta hizmetin adını, nereden yapıldığını (e-Devlet / kurum sitesi / şahsen) ve kaynağı ver.
-4. Doğrulanan yeni bilgiyi ilgili dosyaya kaynak ve tarihle ekle.
+1. Önce `rehberler/` ve `kurumlar/` altında ara.
+2. Bilgi yoksa, `son_kontrol` eskiyse ya da `durum: kısmen doğrulandı` ise web'den kontrol et (turkiye.gov.tr, kurumun resmi sitesi).
+3. Cevapta hizmetin resmi adını, kanalı (e-Devlet / kurum sitesi / şahsen), linki ve kaynağı ver.
+4. Doğrulanan yeni bilgiyi şablona uygun şekilde ilgili modüle yaz; kurum README'sindeki hizmet tablosunu, yeni kurumsa kök `README.md` kurum tablosunu güncelle.
 
-## Dosya düzeni
+## Kurallar
 
-- `konular/<konu>.md`: konu başına bir dosya
-- Her maddede: ne işe yarar, nereden yapılır, kaynak, son kontrol tarihi
+- Uydurma URL yok. Sadece açılıp görülen resmi linkler.
+- Her hizmette `son_kontrol` tarihi ve kaynak listesi olur.
