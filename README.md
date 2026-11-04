@@ -1,8 +1,9 @@
-# devlet-skills
+# turkiye-os
 
-Türkiye devlet kurumları ve e-Devlet hizmetleri için modüler bilgi bankası. Her hizmet kendi dosyasında: resmi ad, link, kurum, ücret, adımlar, kaynak.
+Türkiye'de yaşamı kolaylaştıran iki şey bir arada:
 
-Kullanım: repoyu Claude ile aç, devletle ilgili işini sor. Kurallar `CLAUDE.md`'de.
+- **Bilgi bankası**: devlet kurumları ve e-Devlet hizmetleri, modül modül. Her hizmet kendi dosyasında: resmi ad, link, kurum, ücret, adımlar, kaynak. Kullanım: repoyu Claude ile aç, devletle ilgili işini sor. Kurallar `CLAUDE.md`'de.
+- **[Eklenti](eklenti/README.md)**: devlet sitelerini sade ve anlaşılır gösteren Chrome eklentisi. Şimdilik KOSGEB LMS.
 
 ## Rehberler
 
@@ -29,6 +30,7 @@ Bir durumla karşılaştığında buradan başla. Her rehber kısa cevap verir, 
 | Gelir İdaresi Başkanlığı (GİB) | [gib](kurumlar/gib/README.md) |
 | Türkiye İş Kurumu (İŞKUR) | [iskur](kurumlar/iskur/README.md) |
 | Karayolları Genel Müdürlüğü (KGM) | [kgm](kurumlar/kgm/README.md) |
+| Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı (KOSGEB) | [kosgeb](kurumlar/kosgeb/README.md) |
 | Milli Savunma Bakanlığı (MSB) | [msb](kurumlar/msb/README.md) |
 | Nüfus ve Vatandaşlık İşleri (NVİ) | [nvi](kurumlar/nvi/README.md) |
 | PTT | [ptt](kurumlar/ptt/README.md) |

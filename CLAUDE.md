@@ -1,6 +1,6 @@
-# devlet-skills
+# turkiye-os
 
-Türkiye devlet kurumları ve e-Devlet işlemleri için bilgi bankası. Kullanıcı devletle ilgili bir işi olduğunda bu repoyu açıp soru sorar.
+Türkiye devlet kurumları ve e-Devlet işlemleri için bilgi bankası, bir de devlet sitelerini sade gösteren Chrome eklentisi. Kullanıcı devletle ilgili bir işi olduğunda bu repoyu açıp soru sorar.
 
 Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkese geçerli bilgi var.
 
@@ -11,6 +11,7 @@ Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkes
 - `rehberler/<konu>.md`: birden çok kurumu kesen senaryolar ("kendini kontrol et", "miras süreci"). İçerik tekrar etmez, hizmet dosyalarına link verir.
 - `_templates/`: `kurum.md` ve `hizmet.md` şablonları. Yeni dosya bunlara uyar.
 - Dosya/klasör adları ASCII kebab-case (`adalet-bakanligi`, `trafik-ceza-sorgulama`).
+- `eklenti/`: tek Chrome eklentisi. Site başına `eklenti/sites/<site>/` klasörü, hepsi tek `manifest.json`'dan yüklenir. Yeni site ekleme adımları `eklenti/README.md`'de. Eklenti bir kurumun sitesine dokunuyorsa o kurumun README'sindeki "Araçlar" bölümüne link verilir.
 
 ## Soru cevaplarken
 
