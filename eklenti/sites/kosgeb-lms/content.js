@@ -401,7 +401,10 @@
   }
 
   repairMarkup();
-  render(readCourse());
+  const course = readCourse();
+  // Moodle serves notices ("Bu kurs şu anda öğrencilere açık değil") on the same URL; leave those untouched.
+  if (!course.sections.length) return;
+  render(course);
   document.body.append(restore);
   let off = false;
   try { off = localStorage.getItem(OFF_KEY) === '1'; } catch {}
