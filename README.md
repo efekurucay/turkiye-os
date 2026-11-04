@@ -3,7 +3,7 @@
 Türkiye'de yaşamı kolaylaştıran iki şey bir arada:
 
 - **Bilgi bankası**: devlet kurumları ve e-Devlet hizmetleri, modül modül. Her hizmet kendi dosyasında: resmi ad, link, kurum, ücret, adımlar, kaynak. Kullanım: repoyu Claude ile aç, devletle ilgili işini sor. Kurallar `CLAUDE.md`'de.
-- **[Eklenti](eklenti/README.md)**: devlet sitelerini sade ve anlaşılır gösteren Chrome eklentisi. Şimdilik KOSGEB LMS.
+- **[Eklenti](eklenti/README.md)**: devlet sitelerini sade ve anlaşılır gösteren Chrome eklentisi. Şimdilik KOSGEB LMS ve Akdeniz Üniversitesi OİBS.
 
 ## Rehberler
 

@@ -1,0 +1,145 @@
+:root {
+  --obsx-ink: #1d2025;
+  --obsx-muted: #7a808a;
+  --obsx-line: #ececef;
+  --obsx-soft: #f6f7f9;
+  --obsx-good: #1f7a4d;
+  --obsx-good-bg: #e7f5ee;
+  --obsx-warn: #9a6200;
+  --obsx-warn-bg: #fdf3df;
+  --obsx-bad: #b42318;
+  --obsx-bad-bg: #fdecea;
+}
+
+html.obsx-on #UpdatePanel1 { display: none !important; }
+
+#obsx-root {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 16px 16px 40px;
+  font: 14px/1.45 "Open Sans", system-ui, -apple-system, sans-serif;
+  color: var(--obsx-ink);
+  -webkit-font-smoothing: antialiased;
+  transition: opacity .15s;
+}
+#obsx-root.is-loading { opacity: .45; pointer-events: none; }
+#obsx-root *, #obsx-root *::before, #obsx-root *::after { box-sizing: border-box; }
+
+.obsx-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.obsx-select {
+  appearance: none;
+  min-width: 200px;
+  padding: 8px 34px 8px 12px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-family: inherit;
+  color: var(--obsx-ink);
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%237a808a' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;
+  border: 1px solid var(--obsx-line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.obsx-select:focus-visible { outline: 2px solid #c9ccd3; outline-offset: 1px; }
+
+.obsx-btn {
+  padding: 5px 10px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  font-family: inherit;
+  color: var(--obsx-muted);
+  background: transparent;
+  border: 1px solid var(--obsx-line);
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.obsx-btn:hover { color: var(--obsx-ink); background: var(--obsx-soft); }
+.obsx-btn-ghost { border-color: transparent; padding: 4px 6px; }
+.obsx-toggle { margin-left: auto; }
+
+.obsx-list {
+  border: 1px solid var(--obsx-line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.obsx-course { padding: 14px 18px; }
+.obsx-course + .obsx-course { border-top: 1px solid var(--obsx-line); }
+.obsx-course.is-empty { padding-top: 11px; padding-bottom: 11px; }
+
+.obsx-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+}
+.obsx-title { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.obsx-code {
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--obsx-muted);
+  font-variant-numeric: tabular-nums;
+}
+.obsx-name { font-size: 15px; font-weight: 600; }
+
+.obsx-meta { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.obsx-muted { color: var(--obsx-muted); font-weight: 400; }
+.obsx-avg { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.obsx-letter {
+  min-width: 34px;
+  padding: 2px 8px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 6px;
+  background: var(--obsx-soft);
+}
+.obsx-letter.good, .obsx-status.good { color: var(--obsx-good); }
+.obsx-letter.warn, .obsx-status.warn { color: var(--obsx-warn); }
+.obsx-letter.bad, .obsx-status.bad { color: var(--obsx-bad); }
+.obsx-letter.good { background: var(--obsx-good-bg); }
+.obsx-letter.warn { background: var(--obsx-warn-bg); }
+.obsx-letter.bad { background: var(--obsx-bad-bg); }
+.obsx-status { font-weight: 500; }
+
+.obsx-exams { list-style: none; margin: 10px 0 0; padding: 0; }
+.obsx-exam {
+  display: grid;
+  grid-template-columns: minmax(90px, 1.3fr) 52px minmax(130px, 1.4fr) 84px 64px;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13.5px;
+}
+.obsx-exam:nth-child(odd) { background: var(--obsx-soft); }
+.obsx-exam-name { color: #4a4f57; }
+.obsx-exam-score { font-size: 16px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.obsx-exam-class { font-variant-numeric: tabular-nums; }
+.obsx-diff { margin-left: 8px; font-size: 12px; font-weight: 600; }
+.obsx-diff.up { color: var(--obsx-good); }
+.obsx-diff.down { color: var(--obsx-bad); }
+.obsx-exam-date { color: var(--obsx-muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.obsx-exam-act { text-align: right; }
+
+@media (max-width: 600px) {
+  #obsx-root { padding: 12px 12px 32px; }
+  .obsx-course { padding: 12px 14px; }
+  .obsx-exam { grid-template-columns: 1fr auto auto; gap: 4px 10px; }
+  .obsx-exam-class { grid-column: 1; grid-row: 2; font-size: 12.5px; }
+  .obsx-exam-date { grid-column: 2 / 4; grid-row: 2; text-align: right; }
+  .obsx-exam-act { grid-column: 3; grid-row: 1; }
+}
