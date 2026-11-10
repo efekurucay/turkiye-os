@@ -11,6 +11,7 @@ Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkes
 - `rehberler/<konu>.md`: birden çok kurumu kesen senaryolar ("kendini kontrol et", "miras süreci"). İçerik tekrar etmez, hizmet dosyalarına link verir.
 - `_templates/`: `kurum.md` ve `hizmet.md` şablonları. Yeni dosya bunlara uyar.
 - Dosya/klasör adları ASCII kebab-case (`adalet-bakanligi`, `trafik-ceza-sorgulama`).
+- `scripts/`: bilgi bankasını resmi kaynaktan yenileyen scriptler (şimdilik `sgk-sss-guncelle.py`, `kurumlar/sgk/sss.md`'yi üretir). Üretilen dosyayı elle düzenleme, script'i yeniden çalıştır.
 - `eklenti/`: tek Chrome eklentisi. Site başına `eklenti/sites/<site>/` klasörü, hepsi tek `manifest.json`'dan yüklenir. Yeni site ekleme adımları `eklenti/README.md`'de. Eklenti bir kurumun sitesine dokunuyorsa o kurumun README'sindeki "Araçlar" bölümüne link verilir.
 
 ## Soru cevaplarken

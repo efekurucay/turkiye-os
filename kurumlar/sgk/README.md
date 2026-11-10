@@ -4,7 +4,7 @@ kisaltma: SGK
 bagli: Çalışma ve Sosyal Güvenlik Bakanlığı ile ilişkili
 site: https://www.sgk.gov.tr
 edevlet: https://www.turkiye.gov.tr/sosyal-guvenlik-kurumu
-son_kontrol: 2026-09-29
+son_kontrol: 2026-11-10
 ---
 
 # Sosyal Güvenlik Kurumu (SGK)
@@ -26,8 +26,12 @@ Sigortalılık, prim, emeklilik ve genel sağlık sigortasını yönetir. Statü
 | [Yurt dışı borçlanma](yurt-disi-borclanma.md) | Yurt dışında geçen süreleri Türkiye sigortasına ekletme |
 | [Normal Şartlarda Ne Zaman Emekli Olabilirim?](ne-zaman-emekli-olabilirim.md) | Emeklilik tarihini hesaplar |
 | [Emeklilik başvurusu](emeklilik-basvurusu.md) | Yaşlılık aylığı talebi |
+| [İşyeri Bildirgesi (işyeri tescili)](isyeri-bildirgesi.md) | İşveren olarak işyerini tescil ettirme, nakil, e-Bildirge kullanıcısı |
+| [Kolay İşverenlik](kolay-isverenlik.md) | Apartman/site yönetimi ve ev hizmeti için otomatik tescil, beyan, teşvik |
+| [Sıkça Sorulan Sorular (SSS)](sss.md) | SGK'nın resmi SSS'sinin tamamı: 887 soru, çalışan/işveren, emeklilik, sağlık |
 
 ## Kaynaklar
 
 - [SGK e-Devlet kurum sayfası](https://www.turkiye.gov.tr/sosyal-guvenlik-kurumu) — erişim 2026-09-29
 - [SGK resmi site](https://www.sgk.gov.tr) — erişim 2026-09-29
+- [SGK mevzuatı (KAYSİS)](https://kms.kaysis.gov.tr/Home/Kurum/22620739) — kanun, yönetmelik, genelge ve tebliğ listesi (998 kayıt) — erişim 2026-11-10
