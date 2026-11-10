@@ -27,6 +27,7 @@ Sigortalılık, prim, emeklilik ve genel sağlık sigortasını yönetir. Statü
 | [Normal Şartlarda Ne Zaman Emekli Olabilirim?](ne-zaman-emekli-olabilirim.md) | Emeklilik tarihini hesaplar |
 | [Emeklilik başvurusu](emeklilik-basvurusu.md) | Yaşlılık aylığı talebi |
 | [İşyeri Bildirgesi (işyeri tescili)](isyeri-bildirgesi.md) | İşveren olarak işyerini tescil ettirme, nakil, e-Bildirge kullanıcısı |
+| [İşyeri Nace Değişiklik Talep](isyeri-nace-degisiklik-talep.md) | İşyerinin NACE (iş kolu) kodunu değiştirtme, SGK bunu nasıl karara bağlar |
 | [Kolay İşverenlik](kolay-isverenlik.md) | Apartman/site yönetimi ve ev hizmeti için otomatik tescil, beyan, teşvik |
 | [Sıkça Sorulan Sorular (SSS)](sss.md) | SGK'nın resmi SSS'sinin tamamı: 887 soru, çalışan/işveren, emeklilik, sağlık |
 
@@ -34,4 +35,4 @@ Sigortalılık, prim, emeklilik ve genel sağlık sigortasını yönetir. Statü
 
 - [SGK e-Devlet kurum sayfası](https://www.turkiye.gov.tr/sosyal-guvenlik-kurumu) — erişim 2026-09-29
 - [SGK resmi site](https://www.sgk.gov.tr) — erişim 2026-09-29
-- [SGK mevzuatı (KAYSİS)](https://kms.kaysis.gov.tr/Home/Kurum/22620739) — kanun, yönetmelik, genelge ve tebliğ listesi (998 kayıt) — erişim 2026-11-10
+- [SGK mevzuatı (KAYSİS)](https://kms.kaysis.gov.tr/Home/Kurum/22620739) — kanun, yönetmelik, genelge ve tebliğ listesi (998 kayıt). Tamamı repoda metin olarak: [SGK mevzuat arşivi](../../kaynaklar/sgk-mevzuat/README.md) — erişim 2026-11-10

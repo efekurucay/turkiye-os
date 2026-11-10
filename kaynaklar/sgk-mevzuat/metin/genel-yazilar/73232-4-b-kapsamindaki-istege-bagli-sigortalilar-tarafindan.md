@@ -1,0 +1,73 @@
+---
+baslik: 4/B KAPSAMINDAKİ İSTEĞE BAĞLI SİGORTALILAR TARAFINDAN YAPILAN ÖDEMELERİN MAHSUBU HAKKINDA YAZI
+tur: Genel Yazılar
+no: 1948366
+resmi_gazete: 
+etiketler: 
+kaysis_id: 73232
+kaynak: https://kms.kaysis.gov.tr/Home/Goster/73232
+sayfa: 1
+metin: pdf
+ek: yok
+cekim: 2026-11-10
+---
+
+# 4/B KAPSAMINDAKİ İSTEĞE BAĞLI SİGORTALILAR TARAFINDAN YAPILAN ÖDEMELERİN MAHSUBU HAKKINDA YAZI
+
+<!-- s.1 -->
+
+T.C.
+                                                   SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI
+     ç r ,i7                                            Sigorta Primleri Genel Müdürlüğü
+     ü*mmi.Ummmm
+               İ mwnmm
+                 V
+
+Sayı :40071718-2069916-E. 1948366                                                       01/04/2016
+Konu: 4/b kapsamındaki isteğe bağlı sigortalılar
+      tarafından yapılan ödemelerin mahsubu
+
+                                                               GlİNEL YAZI
+
+          Bilindiği üzere, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 52 nci
+maddesinin dördüncü fıkrasında;
+          "İsteğe bağlı sigortalıların zorunlu sigortalılık nedeniyle prim borcunun bulunması
+halinde, isteğe bağlı sigortaya tâbi ödenen primler öncelikle zorunlu sigortalılık nedeniyle Kuruma
+olan borçlarına mahsup edilir."
+          hükmü yer almaktadır.
+          İlgili Kanun maddesi hükmüne istinaden MOSIP sisteminde program çalışmaları devam
+etmekte olup MOSİP sistemindeki programın işletime açılmasının ardından isteğe bağlı sigortalılar
+tarafından;
+          1- Yapılan ödemeler 5510/4-1 .b kapsamındaki yasal ödeme süresi geçmiş prim borçlan
+ile 60/g kapsamındaki yasal ödeme süresi geçmiş genel sağlık sigortası prim borçlarına mahsup
+edilecektir.
+          2- Hem 5510/4-1 .b, hem de 60/g kapsamında borcunun bulunması halinde isteğe bağlı
+sigortalılık kapsamında yapılacak ödeme, vadesi geçmiş en eski dönem borcundan başlanılarak
+mahsup edilecektir.
+          3- Gerek cari aylara, gerekse gedmiş dönemlere ilişkin ödemeler 5510/4-1 .b ve 60/g
+borçlarına aktarılacak, buna karşın isteğe bağlı sigortalılar tarafından isteğe bağlı yapılandırma
+kapsamında ödenen paralar, yapılandırma işlemi bozma koşuluna girmemiş olmak kaydıyla isteğe
+bağlı yapılandırma taksitlerine mahsup edilecektir.
+          4- Yapılan ödemelerin mahsubu sırasında, 5510/4.1-b ve 60/g kapsamında yasal ödeme
+süresi geçmiş bir borç olmakla birlikte bu borçların yapılandırılmış veya taksitlendirilmiş olması
+halinde yapılandırma ve taksitlendirme kapsılmına giren borçlar için aktarım yapılmayacaktır.
+          MOSİP sistemindeki program lamamlanıncaya kadar, Sigorta Yazılımları Daire
+Başkanlığınca Güvence programında yapılmakta olan, 5510 sayılı Kanunun 4 üncü maddesinin
+birinci fıkrasının (b) bendine tabi sigortalılıkları sonlandırıldıktan sonra Kanunun 50 nci maddesine
+göre isteğe bağlı sigortalılıkları başlatılanların, 1/1/2016 tarihinden itibaren isteğe bağlı sigorta
+kapsamında yaptıkları ödemelerin öncelikle 5510 sayılı Kanunun 4 üncü maddesinin birinci
+fıkrasının (b) bendi (4 nolu alt bent hariç) kapsamındaki prim borçlarına mahsup edilmesine ilişkin
+program işletime açılmıştır.
+          Bu durumda bulunan isteğe bağlı sigortalı olanların listesi, il/merkez müdürlüklerine
+gönderilecek olup, listede bulunan sigortalılar ile zorunlu sigortalılıktan kaynaklanan prim borcu
+olan ve isteğe bağlı sigortalılığı başlatılanların 1/1/2016 tarihinden itibaren veya tescil tarihlerinden
+itibaren cari dönem borçlan için ödedikleri primlerin mahsubu hakkında bilgilendirme il/merkez
+müdürlüklerimizce sağlanacaktır.
+          Bilgi edinilmesini ve gereğini rica ederim.
+                                                                                 Ahmet AÇIKGÖZ
+                                                                                   Genel Müdür
+
+Bu belge, 5070 sayılı Elektronik İmza Kanununun 5 inci maddesi gereğince güvenli elektronik imza ile imzalanmıştır
+Mithatpaşa Cad. No:7(D Blok) 0641OSıhhiye/ANKARA                                            Ayrıntılı bilgi: Gökhan TUNA
+Tel: (0312)458 80 11 Faks: (0312) 433 09 98                                                                Daire Başkanı V.
+e-posta: etuna(2z),sek. eov.tr Elektronik Ağ: www.sek.eov.tr                                          Tel: (0312)458 80 11

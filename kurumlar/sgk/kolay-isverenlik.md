@@ -11,12 +11,12 @@ durum: kısmen doğrulandı
 
 # Kolay İşverenlik
 
-Apartman/site yönetimi ve evinde sigortalı çalıştıran kişiler için SGK'nın kolaylaştırılmış işveren sistemi. İşyerini tescil ettirirken "kolay işverenlik" seçilirse kayıtta tanımladığın sigortalılar için işe giriş bildirgesi otomatik oluşur ve prim tahakkuku, sisteme beyan ettiğin güne göre otomatik çıkar. Apartman yönetimleri bu durumda Muhtasar ve Prim Hizmet Beyannamesi göndermez.
+Apartman/site yönetimi ve evinde sigortalı çalıştıran kişiler için SGK'nın kolaylaştırılmış işveren sistemi. İşyerini tescil ettirirken "kolay işverenlik" seçilirse kayıtta tanımladığın sigortalılar için işe giriş bildirgesi otomatik oluşur ve prim tahakkuku, sisteme beyan ettiğin güne göre otomatik çıkar. Konut kapıcılığı işyerleri bu durumda aylık prim ve hizmet belgesi ya da muhtasar ve prim hizmet beyannamesi vermez.
 
 ## Kimler için
 
-- **Apartman ve site yönetimleri** (konut kapıcılığı işyeri). Geçiş isteğe bağlı.
-- **Evinde ayda 10 günden fazla sigortalı çalıştıran gerçek kişiler** (5510 sayılı Kanun Ek 9, ev hizmeti). SGK'nın kendi metinleri 10. günü farklı yazıyor: kılavuz "10 günden fazla", [SSS](sss.md#ek-9) "10 gün ve üzeri" diyor. Tam 10 gün için SGK'ya sor. Ayda 10 günden az çalıştırma kolay işverenlik değil, ayrı bir yöntem; bkz. [SSS, EK 9](sss.md#ek-9).
+- **Apartman ve site yönetimleri** (konut kapıcılığı işyeri). 1/3/2019'dan beri kolay işverenlik kapsamında; geçiş işverenin isteğine bağlı. Bu işyerlerinde Ek 9 çalışmasında ayda 1-9 gün / 10 gün ve üzeri ayrımı yapılmaz.
+- **Evinde sigortalı çalıştıran gerçek kişiler** (5510 sayılı Kanun Ek 9, ev hizmeti), ayda 10 günden fazla çalıştırıyorsa. SGK'nın metinleri 10. günü farklı anlatıyor: genel yazı "10 günden fazla" diyor, [SSS](sss.md#ek-9) "10 gün ve üzeri" diyor, kolay işverenlikte ise 10 günden az beyan girilemiyor (yani 10 gün girilebilir). Tam 10 gün için SGK'ya sor. Ayda 10 günden az çalıştırma kolay işverenlik değil, ayrı bir yöntem; bkz. [SSS, EK 9](sss.md#ek-9).
 
 ## Nasıl yapılır
 
@@ -54,14 +54,20 @@ Kolay işverenliğe geçen işveren kullanıcı adı ve şifresiyle e-SGK'dan **
 **"İşyerini yasal süreden sonra tescil ettiriyorum."**
 Geriye dönük tescil yapılabilir. Bu durumda kolay işverenliğe geçiş tarihi, bildirgeyi sisteme girdiğin tarih olur ve sonraki süreler için otomatik tahakkuk oluşur. Süresi geçmiş dönemlerin belgeleri e-Bildirge v.2 sistemiyle gönderilir. Beyana göre otomatik tahakkuk, tescilin onaylandığı ve işyeri sicil numarasının üretildiği ay ve sonrası için oluşur.
 
-**"Ev hizmetinde kolay işverenliğe geçtim, eski yönteme dönebilir miyim?"**
-Dönemezsin (alomaliye.com'daki SGK genelgesi derlemesine göre). Karar vermeden önce SGK'ya doğrula.
+**"Kolay işverenliğe geçtim, eski yönteme dönebilir miyim?"**
+Dönemezsin. Hem konut kapıcılığı hem ev hizmeti genelgesi bunu açıkça yazıyor: kolay işverenliğe geçen işyerleri eski e-Bildirge yöntemiyle aylık prim ve hizmet belgesi veremez. Karar vermeden önce emin ol.
+
+**"Ev hizmeti işyerimde sonradan neyi değiştiremem?"**
+Kolay işverenlikteki ev hizmeti işyerleri nakil ve intikal yapabilir ama nevi değişikliği, devir, katılım ve birleşme yapamaz. Mahiyet kodu, defter tipi ve tescil türü (devamlı/geçici) değiştirilemez. NACE kodu yalnızca 9700.10 olabilir. Aracı girişi yapılamaz.
 
 ## Dikkat
 
 - Beyan ve teşvik tanımlamasını yapmayı unutma; yapmazsan 30 gün, alt sınırdan, teşviksiz beyan oluşur.
-- Otomatik tahakkuk kayıtları kontrol etme sorumluluğunu kaldırmaz.
-- Kaynak kılavuzun yayın tarihi belli değil; "e-SGK" ve "e-Bildirge v.2" adlarının güncel karşılığını SGK ekranında kontrol et.
+- Ev hizmeti işyerlerinde beyan en az 10 gün girilebilir; yabancı uyruklu sigortalı için en az 30 gün.
+- Ev hizmetinde kolay işverenliğe EVET diyerek tescil olursan işyeri ve sigortalı bildirimlerini çalışmanın başladığı ayın son gününe kadar yapabilirsin. Önce 9700 NACE koduyla gerçek kişi işyeri olarak tescil edip sonra geçersen aynı kural geçiş ayı ve sonrası için geçerli.
+- İşveren ile sigortalının akrabalık ve adres kontrolleri sürer (yabancı uyruklu sigortalılar hariç): aynı evde oturan üçüncü dereceye kadar akrabalar ev hizmeti sayılmaz.
+- Otomatik tahakkuk, kayıtları kontrol etme sorumluluğunu kaldırmaz.
+- Kılavuzdaki "e-SGK" ve "e-Bildirge v.2" adlarının güncel karşılığını SGK ekranında kontrol et.
 
 ## İlgili
 
@@ -72,5 +78,5 @@ Dönemezsin (alomaliye.com'daki SGK genelgesi derlemesine göre). Karar vermeden
 ## Kaynaklar
 
 - [Kolay İşverenlik Kapsamında İşyeri Tescilinin Elektronik Ortamda Yapılmasına İlişkin Kullanma Kılavuzu — SGK](https://uyg.sgk.gov.tr/stw/kolay_i%C5%9Fverenlik_internet_tescili.pdf) — erişim 2026-11-10
-- [Konut kapıcılığı işyerleri kolay işverenlik kapsamına alındı — cottgroup.com](https://cottgroup.com/tr/mevzuat/item/konut-kapiciligi-isyerleri-kolay-isverenlik-kapsamina-alindi) (resmi olmayan derleme) — erişim 2026-11-10
-- [Ek-9 kapsamındaki ev hizmetleri işyerlerinin kolay işverenlik kapsamına alınması — alomaliye.com](https://www.alomaliye.com/2021/02/16/ek-9-kapsamindaki-ev-hizmetleri-isyerlerinin-kolay-isverenlik-kapsamina-alinmasi/) (SGK genelgesi derlemesi, resmi olmayan) — erişim 2026-11-10
+- [Ek-9 kapsamındaki ev hizmetleri işyerlerinin kolay işverenlik kapsamına alınması, 16.02.2021 tarihli genel yazı — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/genel-yazilar/170705-ek-9-kapsamindaki-ev-hizmetleri-isyerlerinin-kolay.md) — erişim 2026-11-10
+- [Ek-9 kapsamında konut kapıcılığı işyerlerinde çalışanlar hakkında 2019/6 sayılı genelge — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/kurum-genelgeleri/150485-5510-sayili-kanunun-ek-9-uncu-maddesi-kapsaminda-konut.md) — erişim 2026-11-10

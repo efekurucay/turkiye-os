@@ -11,13 +11,14 @@ Kişisel notlar burada tutulmaz (onlar `/yahya`'da). Burada sadece genel, herkes
 - `rehberler/<konu>.md`: birden çok kurumu kesen senaryolar ("kendini kontrol et", "miras süreci"). İçerik tekrar etmez, hizmet dosyalarına link verir.
 - `_templates/`: `kurum.md` ve `hizmet.md` şablonları. Yeni dosya bunlara uyar.
 - Dosya/klasör adları ASCII kebab-case (`adalet-bakanligi`, `trafik-ceza-sorgulama`).
-- `scripts/`: bilgi bankasını resmi kaynaktan yenileyen scriptler (şimdilik `sgk-sss-guncelle.py`, `kurumlar/sgk/sss.md`'yi üretir). Üretilen dosyayı elle düzenleme, script'i yeniden çalıştır.
+- `kaynaklar/<kurum>-mevzuat/`: kurumun resmi mevzuatının metin arşivi (şimdilik `kaynaklar/sgk-mevzuat/`, 998 belge). Modüllerdeki iddialar burada bulunan birincil metne dayanır ve ona link verir. Önce `indeks.md`'ye, sonra `grep` ile `metin/` altına bak. Orijinal PDF'ler git'te değil, yerelde (`pdf/`, `ek/`).
+- `scripts/`: bilgi bankasını resmi kaynaktan yenileyen scriptler: `sgk-sss-guncelle.py` (`kurumlar/sgk/sss.md`), `sgk-mevzuat-indir.py` (`kaynaklar/sgk-mevzuat/`). Üretilen dosyayı elle düzenleme, script'i yeniden çalıştır.
 - `eklenti/`: tek Chrome eklentisi. Site başına `eklenti/sites/<site>/` klasörü, hepsi tek `manifest.json`'dan yüklenir. Yeni site ekleme adımları `eklenti/README.md`'de. Eklenti bir kurumun sitesine dokunuyorsa o kurumun README'sindeki "Araçlar" bölümüne link verilir.
 
 ## Soru cevaplarken
 
 1. Önce `rehberler/` ve `kurumlar/` altında ara.
-2. Bilgi yoksa, `son_kontrol` eskiyse ya da `durum: kısmen doğrulandı` ise web'den kontrol et (turkiye.gov.tr, kurumun resmi sitesi).
+2. Bilgi yoksa, `son_kontrol` eskiyse ya da `durum: kısmen doğrulandı` ise önce `kaynaklar/` arşivine (genelge, genel yazı, yönetmelik), sonra web'e bak (turkiye.gov.tr, kurumun resmi sitesi).
 3. Cevapta hizmetin resmi adını, kanalı (e-Devlet / kurum sitesi / şahsen), linki ve kaynağı ver.
 4. Doğrulanan yeni bilgiyi şablona uygun şekilde ilgili modüle yaz; kurum README'sindeki hizmet tablosunu, yeni kurumsa kök `README.md` kurum tablosunu güncelle.
 

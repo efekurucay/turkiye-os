@@ -1,0 +1,93 @@
+---
+baslik: 2012 YILI SAYIŞTAY TASLAK RAPORU HAKKINDA YAZI
+tur: Genel Yazılar
+no: 2580234
+resmi_gazete: 
+etiketler: 
+kaysis_id: 73869
+kaynak: https://kms.kaysis.gov.tr/Home/Goster/73869
+sayfa: 2
+metin: pdf
+ek: yok
+cekim: 2026-11-10
+---
+
+# 2012 YILI SAYIŞTAY TASLAK RAPORU HAKKINDA YAZI
+
+<!-- s.1 -->
+
+T.C.
+                                            SOSY AL GOVENLiK                  KURUMU       BASKANLIGI
+                                                             Strateji   Gelistirme   Baskanhgi
+
+SaYI     : 17636183174206/2580234                                                                           10107/2013
+Konu : 2012 YIII Sayistay Taslak Raporu
+
+                                                              GENEL YAZI
+
+          Bilindigi ilzere, Strateji Gelistirme Baskanhgumzca             gerek yazi, gerekse e-posta ile n
+Mudurlugunuzce        saghk hizrnet sunucularina veri len ve 90 gUnU gecen saghk avanslanrun en kisa
+sUrede kapatilrnast icin gerekli tedbirlerin almmasi talep edilmistir,
+          Yapilan kontrollerde, saglik hizmet sunuculanna odeme yapan n MUdUrlUklerimizin bir
+cogunda 31112/2012 tarihinden onceki yrllara ait kapanmamis avanslann oldugu tespit edilmis olup
+gerekli tedbirlerin almmamasi halinde             bu durumun 2013 yilmda da devam edecegi tahmin
+edilmektedir,
+          Ayrica, 29/05/2013 tarihli Resmi Gazetede yayunlanarak                  yUrUrlUge giren 6486 sayih
+Kanunun 6 mCI maddesiyle              5510 sayih Sosyal Sigortalar ve Genel Saglik Sigortasi Kanununa
+eklenen Gecici 49 uncu maddede; "97 nci maddenin yedinci fikrasi geregince, saghk hizmet
+sunucularrn 111 sunrn us olduklarr h izmetlere i1iskin olarak 16/01/2012 tarih inden once Kuruma
+teslim ettikleri fatura ve eki belgelerden, teslim tarihinden itibaren U~ ay icinde incelenernedigi
+icin avansi kapatilamayan fatura ve eki belgelerin, bu sUreden sonraki donemde yaprlan incelernesi
+sonucunda saghk hizmet sunucusuna yersiz oderne yapildrguun tespit edilmesi halinde, tespit
+edilen yersiz oderne tutarr icin kanuni faiz tahakkuk ettiririlmez.
+           Bu maddenin           yUrUrlUk tarihinden       once, saghk        hizmet sunuculan            tarafrndan
+ 16/01 11012 tarihinden once Kuruma teslim edilen fatura ve eki belgelerden dolayi Kuruma
+tahakkuk ettirilen faizle ilgili dava konusu edilen faiz tutarlan, davacirun davasrndan feragat etmesi
+halinde terkin edilir. Bu madde kapsamrna giren fiiller icin bu maddenin yururluge girdigi tarihten
+once uygulanrrus faize iliskin tahsil edilen tutarlar iade ve rnahsup edilrnez" hukmll yer almaktadir.
+Vasa hUkmU sadece 16/01/2012 tarihinden once teslim edilen faturalarr kapsadlgll1dan bu tarihten
+sonra teslim edilen faturalarrn yasal sUrede incelemesinin                 tamamlanamamasl          halinde tatura
+incelemesi sonucu belirlenen kesinti tutarlarrna avans tarihinden itibaren uygulanan kanuni faizle
+ilgili    Kurumumuzla        sagltk hizmet sunuculan araslllda nizalarll1 ya~anmaya devam edecegi
+ongorUlmektedir.
+           Bu husus Sayl~tay Ba~kanllgl'nm             "Sosyal GUvenlik Kurumu 2012 YIlt Oenetim
+Raporu"nda        da yer almakta olup Sagllk Hizmet Sunuculanna                    veri len sagltk avanslarrmn
+zamanlllda      kapatdmadlgllldan       bahisle gerekli tedbirlerin      alll1arak avanslann         bir an once
+kapatrlmasl talep edilmektedir.
+          SaYI~tay Ba~kanltglllll1 yine aym raporunda Kurumumuz 2012 mizan raporunda 165 no'lu
+"Mahsup Oonemine Aktarrlan Avans ve Krediler Hesabl"mn mahsup donemi ge~tigi halde
+kapatrlmadlgl,      "197.03.01-Kasa      SaYIlTI Noksanlan Hesabl" ile "197.03.99-0iger              Oonen Varl!k
+SaYlm Noksanlarr            Hesabl"nlll    da bakiye verdigi, bu hesaplann            incelenerek      bakiyelerinin
+"140-Ki~ilerden        Alacaklar      Hesabl"yla   kapatrlarak   ilgililerden      tahsili    cihetine     gidilmesi
+belirtilmektedir.
+Bu beige, 5070 saYlh Elektronik imza Kanununun 5 inci maddesi geregince gUvenli elektronik imza ile imzalamTIl~tlr
+Adres Ziyabey Cad. No 6 06520 8algatJANKARA                                              Aynntrlr bilgi i~in irtibatFikri OSTONTA$ $b Md
+Tel(312) 2078567 Faks: (312) 2078146
+e-posta: lustuntas2@sgk.gov.tr ElektronikAg:www.sgk.gov.tr
+
+<!-- s.2 -->
+
+n mtidtirltiklerimizin,        Baskanhgmm
+                                                  Sayistay Kurumumuzla ilgili 2012 YIII Taslak
+Raporunda belirtilen hususlar ile ilgili olarak mizan kontrollerini yapmalanm ve 165-197 kodlu
+hesaplann bakiyelerini en kisa stirede kapatmalanru, ayru sekilde incelemesi tamamlanamayan
+saghk faturalanrun bir an once incelenerek avanslanrun kapaulmasmm             saglanmasuu, fatura
+incelemeleri icin personel ihtiyaclannm belirlenerek Genel Saghk Sigortasi Genel Mudtlrlugt; ve
+Insan Kaynaklan Daire Baskanlrgt nezdinde gerekli girisirnlerin yapilmasrru rica ederim.
+
+                                                                                    Ahmet A<;IKGOZ
+                                                                               Strateji Gelistirme Baskaru
+
+EK:
+  I-Liste (3 sayfa)
+
+DAGITIM:
+Geregi :                                                      Bilgi:
+il Mtidtirltiklerine                                          Baskanhk Makarm
+                                                              Genel Saghk Sigortasi Genel Mudurlugt;
+                                                              insan Kaynaklan Daire Baskanhgi
+
+Bu beIge, 5070 sayih Elektronik Imza Kanununun 5 inci maddesi geregince giivenli elektronik imz~ ile imzalanrmsnr
+Adres:Ziyabey Cad. No:6 06520 8algatJANKARA                                Ayrmtil: bilgi icin irtibatFikri   USTUNTA$   $b.Md.
+Tel(312) 2078567 Faks: (312) 2078146
+e-posta: fustuntas2@sgk.gov.tr Elektronik Ag:www.sgk.gov.tr

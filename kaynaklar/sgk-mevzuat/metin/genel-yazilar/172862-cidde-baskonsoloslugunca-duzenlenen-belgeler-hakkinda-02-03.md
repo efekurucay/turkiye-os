@@ -1,0 +1,59 @@
+---
+baslik: CİDDE BAŞKONSOLOSLUĞUNCA DÜZENLENEN BELGELER HAKKINDA 02.03.2021 TARİHLİ VE 21221694 SAYILI GENEL YAZI
+tur: Genel Yazılar
+no: 21221694
+resmi_gazete: 
+etiketler: 
+kaysis_id: 172862
+kaynak: https://kms.kaysis.gov.tr/Home/Goster/172862
+sayfa: 1
+metin: pdf
+ek: yok
+cekim: 2026-11-10
+---
+
+# CİDDE BAŞKONSOLOSLUĞUNCA DÜZENLENEN BELGELER HAKKINDA 02.03.2021 TARİHLİ VE 21221694 SAYILI GENEL YAZI
+
+<!-- s.1 -->
+
+T.C.
+                                 SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI
+                                    Emeklilik Hizmetleri Genel Müdürlüğü
+
+Sayı : E-40552758-010.06.01-21221694                                                                                      02.03.2021
+Konu : Cidde Başkonsolosluğunca Düzenlenen
+       Belgeler
+
+                                                         GENEL YAZI
+
+        Yurt Dışı Borçlanma İşlemleri konulu 10.01.2021 tarihli ve 2021/2 sayılı Genelgenin İkinci
+Bölümünün Yurt Dışı Sürelerini Belgelendirmek başlıklı ikinci maddesinin 2.6. Yurt Dışı Sürelerinin
+Belgelendirilmesine İlişkin Ortak ve Diğer Hususlar alt başlığının (3/a) numaralı bendinde, T.C. Doha
+Büyükelçiliğince düzenlenmiş hizmet ve/veya ikamet belgelerinin tamamı ile T.C. Riyad Büyükelçiliği
+Çalışma ve Sosyal Güvenlik Müşavirliğince 03.07.2019 tarihinden önce düzenlenmiş hizmet ve/veya
+ikamet belgelerinin borçlanma işlemi yapılmadan teyidi alınmak üzere Emeklilik Hizmetleri Genel
+Müdürlüğüne gönderileceği talimatlandırılmıştır.
+        Diğer taraftan, yurt dışı borçlanma müracaat tarihine bakılmaksızın T.C. Cidde
+Başkonsolosluğunca 07.03.2019 tarihinden önce düzenlenmiş ve daha önce belge teyit işlemi yapılmamış
+hizmet ve/veya ikamet belgeleri ile talepte bulunanların belge örneklerinin borçlanma işlemi yapılmadan
+teyidi alınmak üzere Genel Müdürlüğümüze gönderilmesi gerekmektedir.
+        Belge teyidi için ilgili dış temsilcilik ile yapılan yazışma sonucuna göre Genel Müdürlükçe
+verilecek olan talimata istinaden, Genelgenin yukarıda belirtilen bölümünde yer alan usul ve esaslar
+doğrultusunda borçlanma işlemi sonuçlandırılacaktır.
+        Bilgi edinilmesini ve gereğini rica ederim.
+
+                                                                                                         İsmail ERTÜZÜN
+                                                                                                          Genel Müdür V.
+
+Dağıtım:
+Gereği:                                                             Bilgi:
+Taşra Teşkilatı                                                     Merkez Teşkilatı
+
+                                               Bu belge, güvenli elektronik imza ile imzalanmıştır.
+
+_______________________________________________________________________________________________________________________________
+Mithatpaşa Cad. No:7 Sıhhiye Çankaya/Ankara                                                             Bilgi için: İrem YÜCEL CENGİZ
+Telefon No: 0 312 458 78 56 Faks No: 0 312 432 12 45                                                                           V.H.K.İ
+e-Posta: ehgm_ysedb@sgk.gov.tr İnternet Adresi: www.sgk.gov.tr
+Kep Adresi: sgk@hs01.kep.tr                                                                           Telefon No: 0 312 458 78 56
+9

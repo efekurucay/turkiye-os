@@ -44,8 +44,9 @@ e-Devlet'te hizmeti aç, **Uygulamaya Git** de; SGK'nın "İşyeri Tescil Uygula
    - Tüzel kamu ve tüzel özel: Yönetici'den sonra **Ortak Bilgileri** adımı da var.
    - Adi ortaklık: Yönetici adımı yok, Ortak Bilgileri var.
 4. İşyeri Bilgileri adımında şunlar istenir (tipe göre bazıları çıkmaz): il-ilçe-**sosyal güvenlik merkezi (SGM)**, sigortalı çalıştırmaya başlanacak tarih, yapılan işin niteliği, kolay işverenlik kapsamında olup olmadığı, işin en çok 30 iş günü süren bir iş (iştir) olup olmadığı, işyeri mahiyeti (devamlı vb.), çalışmaya başlayacak sigortalı sayısı, defter tipi, ortak sayısı, faaliyet sektörü, meslek teşekkülü, ticaret sicil/vakıf/dernek no, yabancı ülkede işçi çalıştırılıp çalıştırılmayacağı.
-5. Belgeleri sisteme PDF ya da JPEG olarak yükle (en fazla 10 adet, her biri en fazla 10 MB). Yüklemezsen SGM'ye elden ya da postayla ulaştır; belgeler ikisinden biriyle ulaşmadan tescil yapılmaz.
-6. Kaydet. Kayıt, seçtiğin SGM'de onaya düşer. Onaydan sonra işyeri sicil numarası oluşur; kayıt **Tescillerim**'de görünür. Belgeler onaya kadar değiştirilebilir, onaydan sonra sadece görüntülenir.
+5. Belgeler: 4/a kapsamında sigortalı çalıştıran işyerlerinde işyeri bildirgesi çoğu durumda yeterlidir. Şu durumlarda belge **zorunludur** (Sosyal Sigorta İşlemleri Yönetmeliği md. 29): alt işveren için asıl işverenle yapılan sözleşmenin örneği, adi ortaklık için noter onaylı ortaklık sözleşmesi, ihale işleri için işin sözleşmesi veya işin üstlenildiğini gösteren idare yazısı, inşaat işyeri için varsa arsa sahibi ile müteahhit arasındaki yapım sözleşmesi. SGK ayrıca gerekirse başka belge isteyebilir.
+6. Belgeleri sisteme PDF ya da JPEG olarak yükle (en fazla 10 adet, her biri en fazla 10 MB). Yüklemezsen SGM'ye elden ya da postayla ulaştır; belgeler ikisinden biriyle ulaşmadan tescil yapılmaz. Bildirgenin çıktısı artık istenmez; SGK'nın elektronik ortamda ulaşabildiği belge ve bilgiler (ör. Ticaret Sicil Gazetesi) senden istenmez.
+7. Kaydet. Kayıt, seçtiğin SGM'de onaya düşer. Onaydan sonra işyeri sicil numarası oluşur; kayıt **Tescillerim**'de görünür. Belgeler onaya kadar değiştirilebilir, onaydan sonra sadece görüntülenir.
 
 **İşyeri sicil numarası** "1-1234-12-12-1234567-123-12-12" biçimindedir. Değişiklik, nakil, e-Bildirge ve e-Borcu Yoktur ekranlarına tireleri atıp birleştirerek **23 hane** girersin (11234121212345671231212).
 
@@ -64,10 +65,13 @@ Başka ildeki adrese taşıdıysan nakledildiği tarihi izleyen **10 gün** içi
 Devirde yeni işveren, devraldığı tarihi izleyen **10 gün** içinde bildirge verir. Miras yoluyla geçişte mirasçılar ölüm tarihinden itibaren en geç **3 ay** içinde verir (md. 11).
 
 **"İşyerimin NACE kodunu değiştirmek istiyorum."**
-e-Devlet'te ayrı bir hizmet var: **İşyeri Nace Değişiklik Talep** (uygulama adresi uyg.sgk.gov.tr). Hizmet, işverenlerin işyerlerinde yaptıkları işin mahiyetinde meydana gelen değişikliğe bağlı olarak NACE kodu değişikliği talebini alır. NACE, faaliyet türünü gösteren koddur; işyeri tescilinde de NACE adımında girilir.
+e-Devlet'te ayrı bir hizmet var: [İşyeri Nace Değişiklik Talep](isyeri-nace-degisiklik-talep.md).
 
 **"e-Bildirge kullanıcısını nasıl değiştiririm?"**
-Ana Menü'deki **e-Bildirge Kullanıcı Değişiklik İşlemleri** düğmesiyle. SGK bu başvuruları e-Devlet'teki işyeri bildirgesi uygulamasından alır. Kullanıcı tanımlandıktan sonra e-Bildirge kullanıcısı e-Devlet'ten onay verir ve şifresini görüntüler (adımlar [Kolay İşverenlik](kolay-isverenlik.md) modülünde).
+Ana Menü'deki **e-Bildirge Kullanıcı Değişiklik İşlemleri** düğmesiyle. Başvuruyu gerçek kişi işyerinde işveren veya işveren vekili, tüzel kamu ve tüzel özel işyerinde yönetici, adi ortaklık/iş ortaklığında işveren veya ortak, apartman yönetiminde yönetici yapar; aracı işyerleri bu yoldan başvuramaz. SGK ünitesi başvuruyu onaylar, ardından e-Sigorta sözleşmesini e-Devlet'ten onaylarsın ve değişiklik tamamlanır. Onaya kadar başvurunu güncelleyebilir, belge yükleyebilir ya da iptal edebilirsin. Kullanıcı kodu ve şifre e-Devlet'ten gösterilir (adımlar [Kolay İşverenlik](kolay-isverenlik.md) modülünde).
+
+**"4857 İşveren Vekili adımı ne işe yarıyor?"**
+6331 sayılı Kanun kapsamında iş sağlığı ve güvenliği hizmetlerini yürütecek işveren ya da işveren vekilinin İSG-KATİP'e kaydolması ve SGK kayıtlarında da bu sıfatla görünmesi gerekir. Bu adımda işyerinin yönetiminde görevli birini 4857 sayılı İş Kanunu'na göre işveren vekili olarak atarsın. Alanı doldurmak zorunlu değil. Her işyeri dosyası için yalnızca bir 4857 işveren vekili atanabilir; 5510 sayılı Kanun'daki işveren vekili uygulaması bundan ayrıdır ve değişmedi.
 
 ## Dikkat
 
@@ -77,6 +81,7 @@ Ana Menü'deki **e-Bildirge Kullanıcı Değişiklik İşlemleri** düğmesiyle.
 
 ## İlgili
 
+- [İşyeri Nace Değişiklik Talep](isyeri-nace-degisiklik-talep.md)
 - [Kolay İşverenlik](kolay-isverenlik.md)
 - [4A İşe Giriş Çıkış Bildirgesi](ise-giris-cikis-bildirgesi.md)
 - [SGK Sıkça Sorulan Sorular](sss.md)
@@ -85,6 +90,7 @@ Ana Menü'deki **e-Bildirge Kullanıcı Değişiklik İşlemleri** düğmesiyle.
 
 - [İşyeri Bildirgesi (4-a lı Sigortalı Çalıştırılanlar Yönünden) — e-Devlet](https://www.turkiye.gov.tr/sgk-4a-isyeri-bildirgesi) — erişim 2026-11-10
 - [5510 sayılı Kanun md. 8, 11, 102 — mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5510.pdf) — erişim 2026-11-10
-- [SGK Genelgesi 2021/36 (belgelerin elektronik yüklenmesi) — alomaliye.com](https://www.alomaliye.com/2021/10/22/sgk-genelgesi-2021-36/) (resmi olmayan derleme) — erişim 2026-11-10
-- [e-Bildirge kullanıcı değişikliği başvurularının e-Devlet'ten yapılması (SGK yazısı) — alomaliye.com](https://www.alomaliye.com/2024/10/22/sgk-e-bildirge-kullanici-degisikligi-basvurularinin-e-devlet-kapisi-uzerinden-yapilmasi/) (resmi olmayan derleme) — erişim 2026-11-10
-- İşyeri Tescil Uygulaması ekranları (uyg.sgk.gov.tr) ve e-Devlet "İşyeri Nace Değişiklik Talep" hizmet sayfası: kullanıcı deneyimi, 2026-11-10
+- [İşveren İşlemleri Genelgesi 2020/20 (2026/12 sayılı genelgeyle işlenmiş hali), bölüm 1.1-1.2 — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/kurum-genelgeleri/208977-isveren-islemleri-konulu-18-06-2020-tarihli-ve-2020-20.md) — erişim 2026-11-10
+- [e-Bildirge kullanıcı değişikliği başvurularının e-Devlet'ten yapılması, 22.10.2024 tarihli genel yazı — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/genel-yazilar/203952-e-bildirge-kullanici-degisikligi-basvurularinin-e-devlet.md) — erişim 2026-11-10
+- [İşyeri tescil programlarında 4857 sayılı Kanun kapsamında işveren vekili tanımlanması, 25.09.2025 tarihli genel yazı — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/genel-yazilar/208024-isyeri-tescil-programlarinda-4857-sayili-kanun-kapsaminda.md) — erişim 2026-11-10
+- İşyeri Tescil Uygulaması ekranları (uyg.sgk.gov.tr): kullanıcı deneyimi, 2026-11-10
