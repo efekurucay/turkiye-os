@@ -77,6 +77,6 @@ Kolay işverenlikteki ev hizmeti işyerleri nakil ve intikal yapabilir ama nevi 
 
 ## Kaynaklar
 
-- [Kolay İşverenlik Kapsamında İşyeri Tescilinin Elektronik Ortamda Yapılmasına İlişkin Kullanma Kılavuzu — SGK](https://uyg.sgk.gov.tr/stw/kolay_i%C5%9Fverenlik_internet_tescili.pdf) — erişim 2026-11-10
+- [Kolay İşverenlik Kapsamında İşyeri Tescilinin Elektronik Ortamda Yapılmasına İlişkin Kullanma Kılavuzu — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/kilavuzlar/kolay-isverenlik-internet-tescili.md) (orijinal PDF: [uyg.sgk.gov.tr](https://uyg.sgk.gov.tr/stw/kolay_i%C5%9Fverenlik_internet_tescili.pdf)) — erişim 2026-11-10
 - [Ek-9 kapsamındaki ev hizmetleri işyerlerinin kolay işverenlik kapsamına alınması, 16.02.2021 tarihli genel yazı — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/genel-yazilar/170705-ek-9-kapsamindaki-ev-hizmetleri-isyerlerinin-kolay.md) — erişim 2026-11-10
 - [Ek-9 kapsamında konut kapıcılığı işyerlerinde çalışanlar hakkında 2019/6 sayılı genelge — SGK, repodaki kopya](../../kaynaklar/sgk-mevzuat/metin/kurum-genelgeleri/150485-5510-sayili-kanunun-ek-9-uncu-maddesi-kapsaminda-konut.md) — erişim 2026-11-10

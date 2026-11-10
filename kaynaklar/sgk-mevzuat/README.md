@@ -13,8 +13,16 @@ SGK'nın resmi mevzuat listesinin (KAYSİS, [kms.kaysis.gov.tr/Home/Kurum/226207
 | `metin/kurum-genelgeleri/` | Genelgeler (399). İşveren İşlemleri Genelgesi, Sigortalılık İşlemleri Genelgesi gibi ana metinler burada. Aynı genelgenin "işlenmiş hali" birkaç sürümle durur; en yeni sürüm en yüksek id'lidir. |
 | `metin/genel-yazilar/` | Genel yazılar (347): uygulamayı değiştiren kısa yazılar |
 | `metin/tebligler/`, `kurum-yonetmelikleri/`, `kanunlar/`, ... | Diğer türler |
+| `kilavuzlar/` | SGK'nın uygulama kılavuzları (PDF + metin, git'te). KAYSİS mevzuat listesinin dışındadır. |
 | `pdf/` | PDF ve HTML orijinaller (git'te yok, yerelde) |
 | `ek/` | Belgelerin ekleri: zip/rar/7z içinde Word ve Excel formları (git'te yok, yerelde, metne çevrilmedi) |
+
+## Kılavuzlar
+
+KAYSİS mevzuat listesinde yer almayan, SGK'nın yayımladığı kullanıcı kılavuzları. Hem orijinal PDF hem metin hali git'tedir.
+
+- [İşyeri Bildirgesinin İnternetten Gönderilmesi](kilavuzlar/isyeri-bildirgesi-internetten-gonderilmesi.md) — erken dönem (pilot Ankara) kılavuzu, **güncel değil**. "7 gün içinde SGM'ye başvuru" kalktı; güncel kural için [İşveren İşlemleri Genelgesi](metin/kurum-genelgeleri/208977-isveren-islemleri-konulu-18-06-2020-tarihli-ve-2020-20.md).
+- [Kolay İşverenlik Kapsamında İşyeri Tescilinin Elektronik Ortamda Yapılmasına İlişkin Kullanma Kılavuzu](kilavuzlar/kolay-isverenlik-internet-tescili.md) — tescil, beyan ve teşvik adımları. Özeti [Kolay İşverenlik modülünde](../../kurumlar/sgk/kolay-isverenlik.md).
 
 ## Metin türleri
 
